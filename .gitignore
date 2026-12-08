@@ -1,0 +1,6 @@
+*.img
+*.bin
+*.deb
+*.buildinfo
+*.changes
+output/
