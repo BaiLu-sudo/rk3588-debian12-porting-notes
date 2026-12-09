@@ -1,0 +1,28 @@
+From fa9bb4993f0f5f79405fa7d96ab2f0bf7f1b0c5e Mon Sep 17 00:00:00 2001
+From: bailu <1727458756@qq.com>
+Date: Tue, 8 Dec 2026 20:31:51 -0500
+Subject: [PATCH] =?UTF-8?q?feat:=20=E6=B5=8B=E8=AF=95=E4=BF=AE=E6=94=B9DTS?=
+MIME-Version: 1.0
+Content-Type: text/plain; charset=UTF-8
+Content-Transfer-Encoding: 8bit
+
+---
+ arch/arm64/boot/dts/rockchip/rk3588-lubancat-5-v2.dts | 2 +-
+ 1 file changed, 1 insertion(+), 1 deletion(-)
+
+diff --git a/arch/arm64/boot/dts/rockchip/rk3588-lubancat-5-v2.dts b/arch/arm64/boot/dts/rockchip/rk3588-lubancat-5-v2.dts
+index bd4e33a70..5b09f5fde 100644
+--- a/arch/arm64/boot/dts/rockchip/rk3588-lubancat-5-v2.dts
++++ b/arch/arm64/boot/dts/rockchip/rk3588-lubancat-5-v2.dts
+@@ -4,7 +4,7 @@
+  * Copyright (c) 2023 EmbedFire <embedfire@embedfire.com>
+  */
+ 
+-/dts-v1/;
++/dts-v1/;   /*bailu*/
+ 
+ #include "rk3588-lubancat-5.dts"
+ 
+-- 
+2.34.1
+
