@@ -1,6 +1,10 @@
-*.img
-*.bin
-*.deb
-*.buildinfo
-*.changes
 output/
+rockdev/
+buildroot/dl/
+buildroot/output/
+prebuilts/
+rkbin/bin/
+u-boot/*.bin
+kernel-6.1/*.o
+*.img
+*.deb
